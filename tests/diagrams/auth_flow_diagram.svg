@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="white" stroke="gray" stroke-width="1"/>
+  <text x="20" y="30" font-family="Arial" font-size="14">Draw.io Diagram</text>
+  <text x="20" y="60" font-family="Arial" font-size="12" fill="gray">
+    Exported from Draw.io MCP Server
+  </text>
+</svg>
